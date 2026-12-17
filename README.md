@@ -2,6 +2,10 @@
 
 ![Cypress E2E](https://github.com/tegargr28/orange-api-testing-automation/actions/workflows/cypress.yml/badge.svg)
 
+![Cypress dashboard tests running against the OrangeHRM demo](img/cypress-demo.gif)
+
+*Dashboard spec running in Cypress: 20 tests, all passing.*
+
 ## Project Overview
 
 This project is a hands-on **QA automation portfolio** built with Cypress against the OrangeHRM demo application. It covers UI end-to-end flows, API validation, negative testing, and basic security checks, using the Page Object Model (POM) and reusable custom commands.
